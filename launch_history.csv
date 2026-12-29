@@ -1,0 +1,21 @@
+timestamp,app_name,category,hour,day_of_week,workspace_mode,duration_min
+2026-12-20 09:05:00,Terminal,Utilities,9,6,Coding,35
+2026-12-20 09:15:00,VS Code,Development,9,6,Coding,120
+2026-12-20 14:10:00,JupyterLab,Data Science,14,6,ML Research,105
+2026-12-21 09:02:00,Terminal,Utilities,9,0,Coding,40
+2026-12-21 09:10:00,VS Code,Development,9,0,Coding,130
+2026-12-21 11:30:00,GitHub,Development,11,0,Coding,20
+2026-12-21 15:00:00,JupyterLab,Data Science,15,0,ML Research,90
+2026-12-22 09:00:00,Terminal,Utilities,9,1,Coding,30
+2026-12-22 09:20:00,VS Code,Development,9,1,Coding,110
+2026-12-22 18:30:00,Obsidian,Productivity,18,1,Writing,40
+2026-12-23 10:00:00,Docker Desktop,DevOps,10,2,DevOps,65
+2026-12-23 10:15:00,Postman,Development,10,2,Coding,35
+2026-12-24 14:20:00,JupyterLab,Data Science,14,3,ML Research,110
+2026-12-24 16:00:00,Kaggle,Data Science,16,3,ML Research,55
+2026-12-25 19:00:00,Obsidian,Productivity,19,4,Writing,30
+2026-12-26 09:10:00,VS Code,Development,9,5,Coding,115
+2026-12-27 14:00:00,JupyterLab,Data Science,14,6,ML Research,95
+2026-12-28 09:05:00,Terminal,Utilities,9,0,Coding,45
+2026-12-28 09:25:00,VS Code,Development,9,0,Coding,125
+2026-12-28 18:45:00,Obsidian,Productivity,18,0,Writing,35
